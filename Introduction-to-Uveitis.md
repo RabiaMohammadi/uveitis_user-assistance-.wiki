@@ -34,5 +34,8 @@ The healthcare providers has classified uveitis into four types depending upon t
 ---
 
 &nbsp;&nbsp;&nbsp;&nbsp;The American Academy of ophthalmologist suggested that the use of cortisteroid drops reduces the inflammation .In addition to this, the ophthalmologist can prescribe the following:- 
+* Oral steroid in the form of tablets. 
+* Steroids in the form of injections given inside or around the eye.  Also in certain cases ,they suggest surgical implants doses in the eye. 
+     
+     It is also suggested that use of immono-suppressants improves the condition of the patients.
  
-> 
