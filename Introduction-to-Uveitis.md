@@ -1,5 +1,5 @@
-
 # Uveitis
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The Uveitis pronounced as (u-vee-i-tis) is an eye condition that affects the eyes. It causes eye redness, swelling  and sensitivity towards the light. In medical terms these are generally referred to as eye inflammation .  The uveitis predominantly affects the middle layer tissue in the eye wall called uvea.The initial signs in the patients include redness in eyes, pain accompanied by blurred vision .
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is estimated that 30,000 people are likely to loose their eye sight due to uveitis .In most cases, this condition can affect the people of all ages including children. However ,the occurrence can differ patient to patient.It can occur in both the eyes or only in one eye. It is considered as one of the chronic eye condition and its warning signs usually starts suddenly and quickly gets worse.
