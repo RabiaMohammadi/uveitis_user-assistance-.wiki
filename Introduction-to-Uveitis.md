@@ -13,7 +13,7 @@ The root cause of the uveitis is still unknown .But according to research and ce
 * Infections like herpes virus,chicken pox virus,TB,syphilis 
 * Some autoimmune disease are also the leading cause of uveitis. 
 
-
+![](https://github.com/RabiaMohammadi/uveitis_user-assistance-/blob/main/Eye%20diagram.jpg)
 
 ### Types 
    -----
